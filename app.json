@@ -1,23 +1,31 @@
 {
-  "expo":{"name":"MCA Kithaka",
-"slug":"mca-kithaka",
-"version":"1.0.0",
-"orientation":"portrait",
-"icon":"./assets/candidate1.jpg",
-"userInterfaceStyle":"light",
-"ios":{
-  "supportsTablet":true
-},
-"android":
-{
-  "adaptiveIcon":{
-    "backgroundColor":"#E6F4FE",
-    "foregroundImage":"./assets/android-icon-foreground.png",
-    "backgroundImage":"./assets/android-icon-background.png",
-    "monochromeImage":"./assets/android-icon-monochrome.png"
-  },
-    "predictiveBackGestureEnabled":false
-  },
-"web":
-{"favicon":"./assets/favicon.png"
-}}}
+  "expo": {
+    "name": "MCA Kithaka",
+    "slug": "mca-kithaka",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/candidate1.jpg",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.otfdurk.mcakithaka"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c192d281-24a2-41e1-852e-4dad4e902ad6"
+      }
+    }
+  }
+}
